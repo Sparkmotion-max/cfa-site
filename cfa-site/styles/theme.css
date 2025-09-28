@@ -1,0 +1,8 @@
+:root {
+  /* Default color palette; adjust per brand */
+  --brand: #1e3a8a;   /* deep indigo */
+  --accent: #f59e0b;  /* warm amber */
+  --ink: #1f2937;     /* dark gray for text */
+  --muted: #6b7280;   /* mid gray for secondary text */
+  --bg: #ffffff;      /* page background */
+}
